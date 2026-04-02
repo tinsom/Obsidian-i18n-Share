@@ -1,1 +1,67 @@
-[]
+[
+    {
+        "id": "ghxPaGm3CTMcqnwhJsOGLGbgeo_yl-cR",
+        "plugin": "obsidian-git",
+        "type": "plugin",
+        "language": "zh-cn",
+        "version": "1.0.0",
+        "supported_versions": "2.38.0",
+        "title": "Git",
+        "description": "Git Localization & Tweaks",
+        "hash": "68eff53068eff53068eff53068eff530",
+        "created_at": "2026-04-02T09:37:15.989Z",
+        "updated_at": "2026-04-02T09:37:15.989Z"
+    },
+    {
+        "id": "8-02LUjUc2APh5zqrYW_1yIjENGhpL2B",
+        "plugin": "obsidian42-brat",
+        "type": "plugin",
+        "language": "zh-cn",
+        "version": "1.0.0",
+        "supported_versions": "2.0.2",
+        "title": "BRAT",
+        "description": "BRAT Localization & Tweaks",
+        "hash": "50c9ab9150c9ab9150c9ab9150c9ab91",
+        "created_at": "2026-04-02T09:37:15.987Z",
+        "updated_at": "2026-04-02T09:37:15.987Z"
+    },
+    {
+        "id": "vG_O4rp432RiKW4wrA5-2qvvAzELNvR1",
+        "plugin": "smart-connections",
+        "type": "plugin",
+        "language": "zh-cn",
+        "version": "1.0.0",
+        "supported_versions": "4.1.8",
+        "title": "Smart Connections",
+        "description": "Smart Connections Localization & Tweaks",
+        "hash": "59bfeaf559bfeaf559bfeaf559bfeaf5",
+        "created_at": "2026-04-02T09:37:15.991Z",
+        "updated_at": "2026-04-02T09:37:15.991Z"
+    },
+    {
+        "id": "rWgFwMt2-0iq3QNaDFQScMl_S1dLsttb",
+        "plugin": "smart-lookup",
+        "type": "plugin",
+        "language": "zh-cn",
+        "version": "1.0.0",
+        "supported_versions": "0.1.2",
+        "title": "Smart Lookup",
+        "description": "Smart Lookup Localization & Tweaks",
+        "hash": "21f93aa221f93aa221f93aa221f93aa2",
+        "created_at": "2026-04-02T09:37:15.990Z",
+        "updated_at": "2026-04-02T09:37:15.990Z"
+    },
+    {
+        "id": "CXgRmgaK7CsDdCa7byISwLCwppDp_c-b",
+        "plugin": "templater-obsidian",
+        "type": "plugin",
+        "language": "zh-cn",
+        "version": "1.0.0",
+        "supported_versions": "2.18.1",
+        "title": "Templater",
+        "description": "Templater Localization & Tweaks",
+        "hash": "5f10c48d5f10c48d5f10c48d5f10c48d",
+        "created_at": "2026-04-02T09:37:15.988Z",
+        "updated_at": "2026-04-02T09:37:15.988Z"
+    }
+]
